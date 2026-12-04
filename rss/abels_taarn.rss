@@ -11,10 +11,21 @@
         <category>Comedy</category>
         <image>
         <title>Abels tårn</title>
-        <url>https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA</url>
+        <url>https://gfx.nrk.no/jnHgVEY4gOvugQBrrVWxBwbXJYf4FadvB_cji0bDmrgA</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Kan man drikke for mye vann?</title>
+            <description>Hvor mye kan for mye være? 
+Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tårns allvitende ekspertise!</description>
+            <pubDate>2026-12-04T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT57M29S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/jnHgVEY4gOvugQBrrVWxBwbXJYf4FadvB_cji0bDmrgA"/>
+            <guid isPermaLink="false">aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Tryna på isen?</title>
