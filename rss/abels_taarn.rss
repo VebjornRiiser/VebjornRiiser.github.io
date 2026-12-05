@@ -11,10 +11,20 @@
         <category>Comedy</category>
         <image>
         <title>Abels tårn</title>
-        <url>https://gfx.nrk.no/jnHgVEY4gOvugQBrrVWxBwbXJYf4FadvB_cji0bDmrgA</url>
+        <url>https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Er nettbanken din i fare?</title>
+            <description>KI har løst mattegåten om kryptering. Dessuten, overbeskytta barn kan bli syke. Og enhjørninghorn finnes</description>
+            <pubDate>2026-12-05T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT31M44S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A"/>
+            <guid isPermaLink="false">2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Kan man drikke for mye vann?</title>
