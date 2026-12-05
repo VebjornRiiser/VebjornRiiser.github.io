@@ -17,6 +17,36 @@
         </image>
         
         <item>
+            <title>Det største sviket (3:3)</title>
+            <description>I en uvanlig rettssak møtes familien igjen. Ble sannheten holdt skjult for dem?</description>
+            <pubDate>2026-12-05T06:02:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/radiodokumentaren/fc34ce91-9f1c-4e49-a322-0f9442a3f522_2a18a361-ea52-4295-86ce-1b4d49afe272_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT35M43S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/OP4n4U9vh20WtUOp61DpEQg0bxZNBFlMUvBb1jEoxlVQ"/>
+            <guid isPermaLink="false">fc34ce91-9f1c-4e49-a322-0f9442a3f522_2a18a361-ea52-4295-86ce-1b4d49afe272_ID192MP3</guid>
+        </item>
+        
+        <item>
+            <title>Noen har visst (2:3)</title>
+            <description>En absurd oppdagelse har snudd opp ned på livet til familien. Så kommer de over enda en hemmelighet.</description>
+            <pubDate>2026-12-05T06:01:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/radiodokumentaren/12c90d3f-49a1-4703-8ec3-2ada2ba4a165_969e3bbb-eb89-4b06-8704-ebecbe9cdd06_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT33M17S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/OP4n4U9vh20WtUOp61DpEQg0bxZNBFlMUvBb1jEoxlVQ"/>
+            <guid isPermaLink="false">12c90d3f-49a1-4703-8ec3-2ada2ba4a165_969e3bbb-eb89-4b06-8704-ebecbe9cdd06_ID192MP3</guid>
+        </item>
+        
+        <item>
+            <title>Verre enn på film (1:3)</title>
+            <description>Storesøster “Bente” skiller seg ut fra de andre i familien. Snart skal de oppdage at det er det en god grunn til.</description>
+            <pubDate>2026-12-05T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/radiodokumentaren/07a12432-44fc-4113-85b9-7c97d51de229_0d1e2344-2955-4308-be51-b6f8b6790111_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT29M38S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/OP4n4U9vh20WtUOp61DpEQg0bxZNBFlMUvBb1jEoxlVQ"/>
+            <guid isPermaLink="false">07a12432-44fc-4113-85b9-7c97d51de229_0d1e2344-2955-4308-be51-b6f8b6790111_ID192MP3</guid>
+        </item>
+        
+        <item>
             <title>Kommer: I feil familie</title>
             <description>Linda vokser opp i en helt vanlig familie. Men en dag oppdager hun at noen har gjort en gigantisk feil.</description>
             <pubDate>2026-12-04T12:00:00+01:00</pubDate>
