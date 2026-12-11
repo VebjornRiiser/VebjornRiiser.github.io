@@ -11,10 +11,21 @@
         <category>Comedy</category>
         <image>
         <title>Abels tårn</title>
-        <url>https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw</url>
+        <url>https://gfx.nrk.no/PLybvsdtEaXsl6J_FaeBzQgNn_G7-LNQ2xqnJutzFpqQ</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Kan du tenke deg frisk?</title>
+            <description>Tenk at vi må til Gjøvik for å finne tankens fulle potensiale!
+Lurer du på rare saker og ting? Finn svar hos Tårnets ekspertpanel.</description>
+            <pubDate>2026-12-11T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT57M32S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/PLybvsdtEaXsl6J_FaeBzQgNn_G7-LNQ2xqnJutzFpqQ"/>
+            <guid isPermaLink="false">0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Unge har mindre sex</title>
