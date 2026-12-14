@@ -11,10 +11,20 @@
         <category>Comedy</category>
         <image>
         <title>Trygdekontoret</title>
-        <url>https://gfx.nrk.no/mFHMzUtP1W5F1bELOY3ahgo2bUknwoVFMyYMQq5Y0m3A</url>
+        <url>https://gfx.nrk.no/wP8MwzAezoZn4EETB0uFbwyYYXjwNU_aZvtlDFmncm9Q</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Blekingegadebanden</title>
+            <description>Den kommunistiske ransligaen stjal 100 millioner kroner, skjulte raketter i seilbrett og vurderte å kidnappe Olav Thon. Journalist Johnny Gimmestad forteller den utrolige historien om Blekingegadebanden.</description>
+            <pubDate>2026-12-14T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/24b5c018-8cca-4b42-b8fa-4fa5180c6487_3ae80444-2982-45ac-b38d-35c98c61c663_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT57M</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/wP8MwzAezoZn4EETB0uFbwyYYXjwNU_aZvtlDFmncm9Q"/>
+            <guid isPermaLink="false">24b5c018-8cca-4b42-b8fa-4fa5180c6487_3ae80444-2982-45ac-b38d-35c98c61c663_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Stalking</title>
