@@ -11,10 +11,20 @@
         <category>Comedy</category>
         <image>
         <title>Abels tårn</title>
-        <url>https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA</url>
+        <url>https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Rudolfs bløff er avslørt</title>
+            <description>Reinsdyret er ikke den du tror. Multiversteori kan løse nissens problem. Og enkel fysikk gir solide pepperkakehus</description>
+            <pubDate>2026-12-16T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/65888cc6-81b1-451b-a9f3-b626ad8284fe_87619627-2d26-487e-8fbd-f4279047672b_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT30M19S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw"/>
+            <guid isPermaLink="false">65888cc6-81b1-451b-a9f3-b626ad8284fe_87619627-2d26-487e-8fbd-f4279047672b_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Stoler du på roboter?</title>
