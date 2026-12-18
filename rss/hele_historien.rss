@@ -11,10 +11,20 @@
         <category>Comedy</category>
         <image>
         <title>Hele historien</title>
-        <url>https://gfx.nrk.no/VMZIGGxm63OSVqYmLdIqKQgQBvpvnwZFDrEv4uIQgR0w</url>
+        <url>https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Kommer i NRK Radio: Den drapsdømte sjubarnsmoren</title>
+            <description>En helt uvanlig drapssak ryster Norge: En sjubarnsmor fengsles for drap på sin egen far og eks-samboer.</description>
+            <pubDate>2026-12-18T08:30:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/hele_historien/b0702e22-70ce-4a44-b09b-9dc1652a9411_677af849-eb64-4483-8c7b-8a9c5b0b1d2d_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT29S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA"/>
+            <guid isPermaLink="false">b0702e22-70ce-4a44-b09b-9dc1652a9411_677af849-eb64-4483-8c7b-8a9c5b0b1d2d_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Kniver i Hyttegata (2:2)</title>

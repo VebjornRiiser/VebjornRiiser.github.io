@@ -11,10 +11,21 @@
         <category>Comedy</category>
         <image>
         <title>Abels tårn</title>
-        <url>https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw</url>
+        <url>https://gfx.nrk.no/ReBFZ5E5DkkJ09NjCpVB0wqleefs5WkomrpCVOwvwXSg</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Jul på jul på Tøyen</title>
+            <description>Bli med på ekte julemirakler når Tårnet feirer jul på TO ulike steder på Tøyen!
+Riktig god jul til alle våre lyttere og deltakere!</description>
+            <pubDate>2026-12-18T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/6e1cb294-6f95-41c2-8503-448aea776a8c_fce83aa5-7e24-42d7-8bad-74bdca74ad09_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT1H10M32S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/ReBFZ5E5DkkJ09NjCpVB0wqleefs5WkomrpCVOwvwXSg"/>
+            <guid isPermaLink="false">6e1cb294-6f95-41c2-8503-448aea776a8c_fce83aa5-7e24-42d7-8bad-74bdca74ad09_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Rudolfs bløff er avslørt</title>
