@@ -11,10 +11,20 @@
         <category>Comedy</category>
         <image>
         <title>Trygdekontoret</title>
-        <url>https://gfx.nrk.no/wP8MwzAezoZn4EETB0uFbwyYYXjwNU_aZvtlDFmncm9Q</url>
+        <url>https://gfx.nrk.no/gLPtBx6HjK_64ITk7RtGzAzRejAjMvrA_GTrOKoFCIGA</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Tater</title>
+            <description>Musiker, kulturformidler og barnebarn av «Tater-Milla»; Nora Christin Pettersen er tater på heltid.</description>
+            <pubDate>2026-12-21T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/01255647-34c3-4a8d-b7fa-367dc855f501_266b8ae2-8ddd-44df-90e1-e5ae54aa12f5_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT53M55S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/gLPtBx6HjK_64ITk7RtGzAzRejAjMvrA_GTrOKoFCIGA"/>
+            <guid isPermaLink="false">01255647-34c3-4a8d-b7fa-367dc855f501_266b8ae2-8ddd-44df-90e1-e5ae54aa12f5_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Blekingegadebanden</title>

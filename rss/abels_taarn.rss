@@ -11,10 +11,40 @@
         <category>Comedy</category>
         <image>
         <title>Abels tårn</title>
-        <url>https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA</url>
+        <url>https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Troen på opiater</title>
+            <description>Ny norsk forskning viser at vi opiater ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.</description>
+            <pubDate>2026-12-21T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT27M28S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA"/>
+            <guid isPermaLink="false">4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3</guid>
+        </item>
+        
+        <item>
+            <title>Appendix 9 - Artikkelen</title>
+            <description>Er rotasjon relativt? Hva skjer med en snurrende vannbøtte i et tomt univers? Grøn og Jemterud får em idé om universets masse.</description>
+            <pubDate>2026-12-18T09:16:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1f1210f7-a46a-47ab-9b89-b2414bf8ad66_92a7beea-523d-47ef-80c4-aec763e42570_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT27M29S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"/>
+            <guid isPermaLink="false">1f1210f7-a46a-47ab-9b89-b2414bf8ad66_92a7beea-523d-47ef-80c4-aec763e42570_ID192MP3</guid>
+        </item>
+        
+        <item>
+            <title>Generell relativitet - Spurtoppgjøret (9:12)</title>
+            <description>Høsten 1915 er Einstein nesten i mål, men så melder en matematiker seg på. Det blir en vanvittig spurt mot målstreken.</description>
+            <pubDate>2026-12-18T09:15:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/a78192dd-9c75-4f99-92c8-92290e6fb368_ded076ab-aefd-4746-bb2e-f7ac87725270_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT38M33S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"/>
+            <guid isPermaLink="false">a78192dd-9c75-4f99-92c8-92290e6fb368_ded076ab-aefd-4746-bb2e-f7ac87725270_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Appendix 8 - Riemanns geometri</title>
