@@ -11,10 +11,20 @@
         <category>Comedy</category>
         <image>
         <title>Abels tårn</title>
-        <url>https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA</url>
+        <url>https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw</url>
         <width>144</width>
         <height>144</height>
         </image>
+        
+        <item>
+            <title>Vå julegave til deg</title>
+            <description>Årets julegave fra Abels tårn til våre lyttere pakkes opp. Hint: klokker som tikker ulikt, og tog som kjører nær lyshastigheten.</description>
+            <pubDate>2026-12-23T06:00:00+01:00</pubDate>
+            <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0cacee8d-c9fc-40bd-8a2b-e11742381255_c1da8856-c255-437a-a8e5-4e17824999b4_ID192MP3.mp3" type="audio/mpeg"/>
+            <itunes:duration>PT30M32S</itunes:duration>
+            <itunes:image href="https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw"/>
+            <guid isPermaLink="false">0cacee8d-c9fc-40bd-8a2b-e11742381255_c1da8856-c255-437a-a8e5-4e17824999b4_ID192MP3</guid>
+        </item>
         
         <item>
             <title>Troen på opioider</title>
